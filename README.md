@@ -26,3 +26,12 @@ python -m http.server 8000
 
 ## Tech
 Single self-contained HTML file (HTML/CSS/JavaScript).
+
+## Desktop app (runs on your PC, no browser)
+`python soc_dashboard.py` — or on Windows just double-click `RUN-SOC.bat`.
+Needs Python 3 only (tkinter is built in). Advanced simulation engine:
+correlated multi-stage attack campaigns progressing through the kill chain
+(Recon -> Initial Access -> Execution -> Persistence -> Privilege Escalation
+-> Lateral Movement -> Collection -> Exfiltration -> Impact), auto-triage
+incident queue with SLA, SOAR playbooks, MITRE ATT&CK tracking, asset health,
+SIEM/SOAR terminals, and 4 scenarios (Normal, Attack Surge, Ransomware, DDoS).
